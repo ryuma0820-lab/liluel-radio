@@ -1,0 +1,320 @@
+{
+  "title": "リルエル・モーニングラジオ",
+  "opening": [
+    {
+      "say": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。"
+    },
+    {
+      "say": "本日は、東京ディズニーリゾートとツイステの公式情報を中心に、確認できた範囲でご案内します。",
+      "show": "本日は、東京ディズニーリゾートとツイステの公式情報を中心に、確認できた範囲でご案内します。"
+    }
+  ],
+  "news": [
+    {
+      "label": "ディズニー公式ニュース一覧",
+      "points": [
+        "2026年のディズニー公式発表をまとめた一覧ページです。",
+        "直近の公式ニュースを確認するための母集団として案内されています。",
+        "今回の確認結果では、一覧ページの存在のみが確かめられています。"
+      ],
+      "lines": [
+        {
+          "say": "まずは、ディズニー公式ニュース一覧です。2026年の公式発表をたどる入口として案内されています。",
+          "show": "ディズニー公式ニュース一覧"
+        },
+        {
+          "say": "直近の個別記事を追うための確認先として使えるページですが、ここでは一覧の存在までをお伝えします。",
+          "show": "ディズニー公式ニュース一覧"
+        }
+      ],
+      "url": "https://www.disney.co.jp/corporate/news/2026?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/corporate/news/2026?utm_source=openai",
+        "title": "ディズニー公式ニュース一覧",
+        "site": "www.disney.co.jp",
+        "description": "2026年のディズニー公式発表をまとめた一覧ページです。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ディズニー公式ニュース一覧",
+      "points": [
+        "ディズニー全体の最新ニュース一覧として確認されています。",
+        "2026年12月3日時点で更新が確認されたページです。",
+        "個別記事の内容までは、この検索結果では確定できていません。"
+      ],
+      "lines": [
+        {
+          "say": "つぎに、ディズニー公式ニュース一覧です。2026年12月3日時点で更新が確認されています。",
+          "show": "ディズニー公式ニュース一覧"
+        },
+        {
+          "say": "個別の記事の内容は、今回の検索結果だけでは確定できていませんので、一覧ページの確認情報としてお届けします。",
+          "show": "ディズニー公式ニュース一覧"
+        }
+      ],
+      "url": "https://www.disney.co.jp/news?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/news?utm_source=openai",
+        "title": "ディズニー公式ニュース一覧",
+        "site": "www.disney.co.jp",
+        "description": "ディズニー全体の最新ニュース一覧として確認されています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "パーク＆リゾート公式ニュース一覧",
+      "points": [
+        "東京ディズニーランド、東京ディズニーシーを含むパーク関連の公式一覧です。",
+        "2026年12月2日から3日ごろの確認情報として示されています。",
+        "直近のパークニュースをたどる基礎情報として使われています。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーリゾートの話題では、パーク＆リゾート公式ニュース一覧が確認できました。",
+          "show": "パーク＆リゾート公式ニュース一覧"
+        },
+        {
+          "say": "東京ディズニーランドと東京ディズニーシーの公式ニュースを探す入口として、静かに押さえておきたいページです。",
+          "show": "パーク＆リゾート公式ニュース一覧"
+        }
+      ],
+      "url": "https://www.disney.co.jp/park/news?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/park/news?utm_source=openai",
+        "title": "パーク＆リゾート公式ニュース一覧",
+        "site": "www.disney.co.jp",
+        "description": "東京ディズニーランド、東京ディズニーシーを含むパーク関連の公式一覧です。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ビリーと魔法のはじまり 入場者プレゼント情報解禁",
+      "points": [
+        "ディズニー公式の映画ニュースです。",
+        "2026年12月1日付の発表として確認されています。",
+        "劇場公開に向けた入場者プレゼントの案内です。"
+      ],
+      "lines": [
+        {
+          "say": "映画ニュースでは、『ビリーと魔法のはじまり』の入場者プレゼント情報が12月1日に解禁されました。",
+          "show": "『ビリーと魔法のはじまり』入場者プレゼント情報解禁"
+        },
+        {
+          "say": "劇場公開に向けた案内として、公式に確認できた内容です。",
+          "show": "『ビリーと魔法のはじまり』入場者プレゼント情報解禁"
+        }
+      ],
+      "url": "https://www.disney.co.jp/movie/billie/news/20261201_02?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/movie/billie/news/20261201_02?utm_source=openai",
+        "title": "ビリーと魔法のはじまり 入場者プレゼント情報解禁",
+        "site": "www.disney.co.jp",
+        "description": "ディズニー公式の映画ニュースです。",
+        "image": "https://lumiere-a.akamaihd.net/v1/images/billie_news_20261130_tn_02_1x1_0555bab1.jpeg?region=0%2C0%2C675%2C675",
+        "icon": null
+      }
+    },
+    {
+      "label": "ツイステ公式NEWS一覧",
+      "points": [
+        "ツイステ公式の発表一覧ページです。",
+        "検索結果では2026年3月29日の項目が確認されています。",
+        "ただし、直近72時間の新着としては確定できていません。"
+      ],
+      "lines": [
+        {
+          "say": "ツイステ公式では、NEWS一覧ページが確認できました。",
+          "show": "ツイステ公式NEWS一覧"
+        },
+        {
+          "say": "今回の検索では、一覧の存在と過去の項目確認までで、直近の新着としては確定していません。",
+          "show": "ツイステ公式NEWS一覧"
+        }
+      ],
+      "url": "https://twisted-wonderland.aniplex.co.jp/news/?article_id=69961&utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://twisted-wonderland.aniplex.co.jp/news/?article_id=69961&utm_source=openai",
+        "title": "ツイステ公式NEWS一覧",
+        "site": "twisted-wonderland.aniplex.co.jp",
+        "description": "ツイステ公式の発表一覧ページです。",
+        "image": "https://twisted-wonderland.aniplex.co.jp/violet/ogimages/ogimage_0808.png",
+        "icon": null
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、確認できた公式情報を中心にお届けしました。",
+      "show": "以上、確認できた公式情報を中心にお届けしました。"
+    },
+    {
+      "say": "今日も穏やかに、すてきな一日になりますように。",
+      "show": "今日も穏やかに、すてきな一日になりますように。"
+    }
+  ],
+  "date": "2026-12-04",
+  "seconds": 101.37,
+  "lines_timed": [
+    {
+      "start": 0.4,
+      "end": 5.741,
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "part": 0
+    },
+    {
+      "start": 5.961,
+      "end": 13.345,
+      "show": "本日は、東京ディズニーリゾートとツイステの公式情報を中心に、確認できた範囲でご案内します。",
+      "part": 0
+    },
+    {
+      "start": 14.035,
+      "end": 23.137,
+      "show": "ディズニー公式ニュース一覧",
+      "part": 1
+    },
+    {
+      "start": 23.357,
+      "end": 30.834,
+      "show": "ディズニー公式ニュース一覧",
+      "part": 1
+    },
+    {
+      "start": 31.524,
+      "end": 40.115,
+      "show": "ディズニー公式ニュース一覧",
+      "part": 2
+    },
+    {
+      "start": 40.335,
+      "end": 49.669,
+      "show": "ディズニー公式ニュース一覧",
+      "part": 2
+    },
+    {
+      "start": 50.359,
+      "end": 56.397,
+      "show": "パーク＆リゾート公式ニュース一覧",
+      "part": 3
+    },
+    {
+      "start": 56.617,
+      "end": 64.279,
+      "show": "パーク＆リゾート公式ニュース一覧",
+      "part": 3
+    },
+    {
+      "start": 64.969,
+      "end": 73.189,
+      "show": "『ビリーと魔法のはじまり』入場者プレゼント情報解禁",
+      "part": 4
+    },
+    {
+      "start": 73.409,
+      "end": 78.703,
+      "show": "『ビリーと魔法のはじまり』入場者プレゼント情報解禁",
+      "part": 4
+    },
+    {
+      "start": 79.393,
+      "end": 83.433,
+      "show": "ツイステ公式NEWS一覧",
+      "part": 5
+    },
+    {
+      "start": 83.653,
+      "end": 91.92,
+      "show": "ツイステ公式NEWS一覧",
+      "part": 5
+    },
+    {
+      "start": 92.61,
+      "end": 96.882,
+      "show": "以上、確認できた公式情報を中心にお届けしました。",
+      "part": 6
+    },
+    {
+      "start": 97.102,
+      "end": 100.678,
+      "show": "今日も穏やかに、すてきな一日になりますように。",
+      "part": 6
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.4,
+      "end": 14.035
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 14.035,
+      "end": 31.524
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 31.524,
+      "end": 50.359
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 50.359,
+      "end": 64.969
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 64.969,
+      "end": 79.393
+    },
+    {
+      "kind": "news",
+      "index": 4,
+      "start": 79.393,
+      "end": 92.61
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 92.61,
+      "end": 101.368
+    }
+  ],
+  "format": "monoradio/news-1",
+  "lang": "ja",
+  "made_at": "2026-12-04T06:38:35+09:00"
+}
