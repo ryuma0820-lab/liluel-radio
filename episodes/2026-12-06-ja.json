@@ -1,0 +1,310 @@
+{
+  "title": "リルエル・モーニングラジオ｜東京ディズニーリゾート＆ツイステニュース",
+  "opening": [
+    {
+      "say": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。"
+    },
+    {
+      "say": "きょうは東京ディズニーリゾートとツイステの、確認できた最新情報を中心にご案内します。",
+      "show": "きょうは東京ディズニーリゾートとツイステの、確認できた最新情報を中心にご案内します。"
+    }
+  ],
+  "news": [
+    {
+      "label": "東京ディズニーリゾート：12月6日の運営情報を確認",
+      "points": [
+        "東京ディズニーランドと東京ディズニーシーの運営カレンダーが更新されています。",
+        "12月6日閲覧時点で、両パークとも9時から21時、入園料金は11,900円の表示です。",
+        "当日の営業情報を確かめたい方に、まず役立つ公式案内です。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーリゾートでは、12月の運営カレンダーが公開されています。",
+          "show": "東京ディズニーリゾート 12月の運営カレンダー"
+        },
+        {
+          "say": "12月6日閲覧時点では、ランドもシーも9時から21時、入園料金は11,900円の表示です。",
+          "show": "12月6日閲覧時点：9:00〜21:00、11,900円"
+        },
+        {
+          "say": "ご予定の前には、最新の表示をご確認くださいませ。",
+          "show": "最新の表示をご確認ください"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/calendar.html?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/tdr/calendar.html?utm_source=openai",
+        "title": "東京ディズニーリゾート：12月6日の運営情報を確認",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "東京ディズニーランドと東京ディズニーシーの運営カレンダーが更新されています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "東京ディズニーリゾート：東京ディズニーシー25周年グッズにスタンバイパス案内",
+      "points": [
+        "東京ディズニーシー25周年をお祝いするグッズについて、スタンバイパスの案内が出ています。",
+        "対象ショップとして、エンポーリオなど複数の店舗が示されています。",
+        "案内は2027年1月12日から当面の間の実施予定として掲載されています。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーリゾートのトップページでは、25周年グッズに関する案内が見られます。",
+          "show": "東京ディズニーリゾート トップページ案内"
+        },
+        {
+          "say": "対象ショップの利用には、スタンバイパスが必要となる予定です。",
+          "show": "スタンバイパス案内"
+        },
+        {
+          "say": "少し先の情報ですが、お出かけ前に目を通しておくと安心です。",
+          "show": "お出かけ前にご確認ください"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/?utm_source=openai",
+        "title": "東京ディズニーリゾート：東京ディズニーシー25周年グッズにスタンバイパス案内",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "東京ディズニーシー25周年をお祝いするグッズについて、スタンバイパスの案内が出ています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ディズニー公式：映画『ビリーと魔法のはじまり』入場者プレゼント情報",
+      "points": [
+        "ディズニー公式ニュースで、映画『ビリーと魔法のはじまり』の入場者プレゼント情報が案内されています。",
+        "掲載日は2026年12月1日です。",
+        "TDR本体の案内ではありませんが、ディズニー公式の最新ニュースとして確認できます。"
+      ],
+      "lines": [
+        {
+          "say": "ディズニー公式ニュースでは、映画『ビリーと魔法のはじまり』の入場者プレゼント情報が掲載されています。",
+          "show": "映画『ビリーと魔法のはじまり』入場者プレゼント情報"
+        },
+        {
+          "say": "掲載は12月1日で、ディズニー公式の新しい話題のひとつです。",
+          "show": "2026年12月1日掲載"
+        },
+        {
+          "say": "映画のおでかけを予定している方は、あわせてご覧くださいませ。",
+          "show": "映画公式ニュース"
+        }
+      ],
+      "url": "https://www.disney.co.jp/movie/news?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/movie/news?utm_source=openai",
+        "title": "ディズニー公式：映画『ビリーと魔法のはじまり』入場者プレゼント情報",
+        "site": "www.disney.co.jp",
+        "description": "ディズニー公式ニュースで、映画『ビリーと魔法のはじまり』の入場者プレゼント情報が案内されています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ツイステ公式：キャラクターソングコレクションのリリース決定",
+      "points": [
+        "Disney Twisted-Wonderland Character Song Collection のCDとデジタル配信が決定しています。",
+        "初回生産限定盤には、MV全14曲を収録したDVDが付く案内です。",
+        "公式NEWS一覧でも、関連情報が確認できます。"
+      ],
+      "lines": [
+        {
+          "say": "ツイステ公式では、キャラクターソングコレクションのリリース決定が案内されています。",
+          "show": "Disney Twisted-Wonderland Character Song Collection"
+        },
+        {
+          "say": "CDとデジタル配信、そして初回生産限定盤の特典も確認できます。",
+          "show": "CD／デジタル配信／初回生産限定盤"
+        },
+        {
+          "say": "音楽の楽しみが広がるお知らせとして、やさしく覚えておきたいですね。",
+          "show": "ツイステ公式NEWS"
+        }
+      ],
+      "url": "https://twisted-wonderland.aniplex.co.jp/news/?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://twisted-wonderland.aniplex.co.jp/news/?utm_source=openai",
+        "title": "ツイステ公式：キャラクターソングコレクションのリリース決定",
+        "site": "twisted-wonderland.aniplex.co.jp",
+        "description": "Disney Twisted-Wonderland Character Song Collection のCDとデジタル配信が決定しています。",
+        "image": "https://twisted-wonderland.aniplex.co.jp/violet/ogimages/ogimage_0808.png",
+        "icon": null
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、リルエル・モーニングラジオでした。",
+      "show": "以上、リルエル・モーニングラジオでした。"
+    },
+    {
+      "say": "きょうも穏やかに、すてきな一日をお過ごしくださいませ。",
+      "show": "すてきな一日をお過ごしください"
+    }
+  ],
+  "date": "2026-12-06",
+  "seconds": 90.19,
+  "lines_timed": [
+    {
+      "start": 0.4,
+      "end": 5.369,
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "part": 0
+    },
+    {
+      "start": 5.589,
+      "end": 11.719,
+      "show": "きょうは東京ディズニーリゾートとツイステの、確認できた最新情報を中心にご案内します。",
+      "part": 0
+    },
+    {
+      "start": 12.409,
+      "end": 17.61,
+      "show": "東京ディズニーリゾート 12月の運営カレンダー",
+      "part": 1
+    },
+    {
+      "start": 17.83,
+      "end": 25.911,
+      "show": "12月6日閲覧時点：9:00〜21:00、11,900円",
+      "part": 1
+    },
+    {
+      "start": 26.131,
+      "end": 30.45,
+      "show": "最新の表示をご確認ください",
+      "part": 1
+    },
+    {
+      "start": 31.14,
+      "end": 37.316,
+      "show": "東京ディズニーリゾート トップページ案内",
+      "part": 2
+    },
+    {
+      "start": 37.536,
+      "end": 42.087,
+      "show": "スタンバイパス案内",
+      "part": 2
+    },
+    {
+      "start": 42.307,
+      "end": 46.998,
+      "show": "お出かけ前にご確認ください",
+      "part": 2
+    },
+    {
+      "start": 47.688,
+      "end": 54.561,
+      "show": "映画『ビリーと魔法のはじまり』入場者プレゼント情報",
+      "part": 3
+    },
+    {
+      "start": 54.781,
+      "end": 59.982,
+      "show": "2026年12月1日掲載",
+      "part": 3
+    },
+    {
+      "start": 60.202,
+      "end": 64.661,
+      "show": "映画公式ニュース",
+      "part": 3
+    },
+    {
+      "start": 65.351,
+      "end": 70.784,
+      "show": "Disney Twisted-Wonderland Character Song Collection",
+      "part": 4
+    },
+    {
+      "start": 71.004,
+      "end": 76.159,
+      "show": "CD／デジタル配信／初回生産限定盤",
+      "part": 4
+    },
+    {
+      "start": 76.379,
+      "end": 81.905,
+      "show": "ツイステ公式NEWS",
+      "part": 4
+    },
+    {
+      "start": 82.595,
+      "end": 85.428,
+      "show": "以上、リルエル・モーニングラジオでした。",
+      "part": 5
+    },
+    {
+      "start": 85.648,
+      "end": 89.503,
+      "show": "すてきな一日をお過ごしください",
+      "part": 5
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.4,
+      "end": 12.409
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 12.409,
+      "end": 31.14
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 31.14,
+      "end": 47.688
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 47.688,
+      "end": 65.351
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 65.351,
+      "end": 82.595
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 82.595,
+      "end": 90.193
+    }
+  ],
+  "format": "monoradio/news-1",
+  "lang": "ja",
+  "made_at": "2026-12-06T12:21:42+09:00"
+}

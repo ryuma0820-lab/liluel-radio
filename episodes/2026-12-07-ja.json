@@ -1,0 +1,270 @@
+{
+  "title": "リルエル・モーニングラジオ",
+  "opening": [
+    {
+      "say": "おはようございます。リルエル・モーニングラジオ、きょうも穏やかにご案内いたします。",
+      "show": "おはようございます。リルエル・モーニングラジオ、きょうも穏やかにご案内いたします。"
+    },
+    {
+      "say": "東京ディズニーリゾートとツイステの、確認できたニュースをやさしくお届けします。",
+      "show": "東京ディズニーリゾートとツイステの、確認できたニュースをやさしくお届けします。"
+    }
+  ],
+  "news": [
+    {
+      "label": "東京ディズニーシー25周年「スパークリング・ジュビリー」開催情報の再確認",
+      "points": [
+        "東京ディズニーシー25周年記念イベントの案内です。",
+        "開催期間は2026年4月15日から2027年3月31日までと示されています。",
+        "公式PDFで記載された記念施策の情報です。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーシー25周年の『スパークリング・ジュビリー』は、2026年4月15日から2027年3月31日までの開催と案内されています。",
+          "show": "東京ディズニーシー25周年「スパークリング・ジュビリー」"
+        },
+        {
+          "say": "記念期間の全体像を、公式の案内であらためて確認できます。",
+          "show": "公式案内"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/pdf/kr.pdf?utm_source=openai#page=1",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/pdf/kr.pdf?utm_source=openai#page=1",
+        "title": "東京ディズニーシー25周年「スパークリング・ジュビリー」開催情報の再確認",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "東京ディズニーシー25周年記念イベントの案内です。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "東京ディズニーシー25周年フード＆ワインフェスティバルの公式案内",
+      "points": [
+        "東京ディズニーシーのフード＆ワインフェスティバル公式リーフレットです。",
+        "開催期間は2026年4月15日から6月30日までと示されています。",
+        "スタンプラリー形式の企画などが確認できます。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーシーのフード＆ワインフェスティバルは、2026年4月15日から6月30日までの案内でした。",
+          "show": "東京ディズニーシー フード＆ワインフェスティバル"
+        },
+        {
+          "say": "こちらは終了済みの企画ですが、公式リーフレットで内容を確かめられます。",
+          "show": "公式リーフレット"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/pdf/leaflet.pdf?utm_source=openai#page=2",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/pdf/leaflet.pdf?utm_source=openai#page=2",
+        "title": "東京ディズニーシー25周年フード＆ワインフェスティバルの公式案内",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "東京ディズニーシーのフード＆ワインフェスティバル公式リーフレットです。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ディズニーホテル宿泊者特典「ハッピーエントリー」対象外日程の更新",
+      "points": [
+        "東京ディズニーリゾート公式の更新情報です。",
+        "ディズニーホテル宿泊者特典「ハッピーエントリー」の対象外日程が更新されました。",
+        "宿泊や予約の確認に関わる案内です。"
+      ],
+      "lines": [
+        {
+          "say": "ディズニーホテル宿泊者特典『ハッピーエントリー』の対象外日程が、公式サイトで更新されています。",
+          "show": "ハッピーエントリー 対象外日程の更新"
+        },
+        {
+          "say": "ご宿泊の予定がある方は、最新の案内をご確認いただくと安心です。",
+          "show": "公式サイト更新情報"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/news/update/tdr/202611",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/tdr/news/update/tdr/202611",
+        "title": "ディズニーホテル宿泊者特典「ハッピーエントリー」対象外日程の更新",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "東京ディズニーリゾート公式の更新情報です。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ツイステ公式：キャラクターソングCD＆デジタル配信のリリース決定",
+      "points": [
+        "ツイステ公式ニュース一覧に掲載された情報です。",
+        "キャラクターソングCDとデジタル配信のリリース決定が案内されています。",
+        "音楽関連の公式発表として確認できます。"
+      ],
+      "lines": [
+        {
+          "say": "ツイステ公式ニュースでは、キャラクターソングCDとデジタル配信のリリース決定が案内されています。",
+          "show": "ツイステ公式ニュース"
+        },
+        {
+          "say": "最新の告知ではありませんが、公式に確認できる音楽情報です。",
+          "show": "キャラクターソングCD＆デジタル配信"
+        }
+      ],
+      "url": "https://twisted-wonderland.aniplex.co.jp/news/",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://twisted-wonderland.aniplex.co.jp/news/",
+        "title": "ツイステ公式：キャラクターソングCD＆デジタル配信のリリース決定",
+        "site": "twisted-wonderland.aniplex.co.jp",
+        "description": "ツイステ公式ニュース一覧に掲載された情報です。",
+        "image": "https://twisted-wonderland.aniplex.co.jp/violet/ogimages/ogimage_0808.png",
+        "icon": null
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "以上、きょうのリルエル・モーニングラジオでした。",
+      "show": "以上、きょうのリルエル・モーニングラジオでした。"
+    },
+    {
+      "say": "すてきな一日を、どうぞやさしくお過ごしください。",
+      "show": "すてきな一日を、どうぞやさしくお過ごしください。"
+    }
+  ],
+  "date": "2026-12-07",
+  "seconds": 78.54,
+  "lines_timed": [
+    {
+      "start": 0.4,
+      "end": 5.787,
+      "show": "おはようございます。リルエル・モーニングラジオ、きょうも穏やかにご案内いたします。",
+      "part": 0
+    },
+    {
+      "start": 6.007,
+      "end": 11.394,
+      "show": "東京ディズニーリゾートとツイステの、確認できたニュースをやさしくお届けします。",
+      "part": 0
+    },
+    {
+      "start": 12.084,
+      "end": 24.576,
+      "show": "東京ディズニーシー25周年「スパークリング・ジュビリー」",
+      "part": 1
+    },
+    {
+      "start": 24.796,
+      "end": 29.673,
+      "show": "公式案内",
+      "part": 1
+    },
+    {
+      "start": 30.363,
+      "end": 37.886,
+      "show": "東京ディズニーシー フード＆ワインフェスティバル",
+      "part": 2
+    },
+    {
+      "start": 38.106,
+      "end": 44.004,
+      "show": "公式リーフレット",
+      "part": 2
+    },
+    {
+      "start": 44.694,
+      "end": 52.078,
+      "show": "ハッピーエントリー 対象外日程の更新",
+      "part": 3
+    },
+    {
+      "start": 52.298,
+      "end": 57.824,
+      "show": "公式サイト更新情報",
+      "part": 3
+    },
+    {
+      "start": 58.514,
+      "end": 65.248,
+      "show": "ツイステ公式ニュース",
+      "part": 4
+    },
+    {
+      "start": 65.468,
+      "end": 70.251,
+      "show": "キャラクターソングCD＆デジタル配信",
+      "part": 4
+    },
+    {
+      "start": 70.941,
+      "end": 74.006,
+      "show": "以上、きょうのリルエル・モーニングラジオでした。",
+      "part": 5
+    },
+    {
+      "start": 74.226,
+      "end": 77.848,
+      "show": "すてきな一日を、どうぞやさしくお過ごしください。",
+      "part": 5
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.4,
+      "end": 12.084
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 12.084,
+      "end": 30.363
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 30.363,
+      "end": 44.694
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 44.694,
+      "end": 58.514
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 58.514,
+      "end": 70.941
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 70.941,
+      "end": 78.538
+    }
+  ],
+  "format": "monoradio/news-1",
+  "lang": "ja",
+  "made_at": "2026-12-07T12:38:54+09:00"
+}
