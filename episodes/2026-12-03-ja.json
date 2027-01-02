@@ -1,0 +1,220 @@
+{
+  "title": "リルエル・モーニングラジオ",
+  "opening": [
+    {
+      "say": "おはようございます。リルエル・モーニングラジオ、きょうもやさしく最新のディズニーニュースをお届けします。",
+      "show": "おはようございます。リルエル・モーニングラジオ、きょうもやさしく最新のディズニーニュースをお届けします。"
+    },
+    {
+      "say": "東京ディズニーリゾートとツイステの、確認できた情報だけを静かにご案内します。",
+      "show": "東京ディズニーリゾートとツイステの、確認できた情報だけを静かにご案内します。"
+    }
+  ],
+  "news": [
+    {
+      "label": "東京ディズニーリゾート公式で音楽アルバム新作が案内",
+      "points": [
+        "『ベスト・オブ・東京ディズニーリゾート・ミュージック ～リメンバー2026～』の発売が案内されています。",
+        "発売日は12月9日（水）とされています。",
+        "パークの一年を音楽で振り返るアルバムとして紹介されています。"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーリゾート公式では、『ベスト・オブ・東京ディズニーリゾート・ミュージック ～リメンバー2026～』の発売が案内されています。",
+          "show": "『ベスト・オブ・東京ディズニーリゾート・ミュージック ～リメンバー2026～』"
+        },
+        {
+          "say": "発売日は12月9日（水）とされています。パークの一年を音楽で振り返る、うれしい一枚になりそうです。",
+          "show": "発売日は12月9日（水）とされています。パークの一年を音楽で振り返る、うれしい一枚になりそうです。"
+        }
+      ],
+      "url": "https://www.disney.co.jp/park/news?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/park/news?utm_source=openai",
+        "title": "東京ディズニーリゾート公式で音楽アルバム新作が案内",
+        "site": "www.disney.co.jp",
+        "description": "『ベスト・オブ・東京ディズニーリゾート・ミュージック ～リメンバー2026～』の発売が案内されています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ディズニー公式で新しいヒロイン企画の掲載",
+      "points": [
+        "ディズニー公式ニュース一覧に『ビリーと魔法のはじまり』関連の最新情報が掲載されています。",
+        "種村有菜さんの描き下ろしスペシャルビジュアル解禁が案内されています。",
+        "東京ディズニーリゾートやツイステ直結ではありませんが、ディズニー総合ニュースとして確認できます。"
+      ],
+      "lines": [
+        {
+          "say": "ディズニー公式ニュースでは、『ビリーと魔法のはじまり』関連の最新情報が掲載されています。",
+          "show": "『ビリーと魔法のはじまり』"
+        },
+        {
+          "say": "種村有菜さんの描き下ろしスペシャルビジュアル解禁が案内されていて、ディズニーの新しい物語の空気がのぞけます。",
+          "show": "種村有菜さんの描き下ろしスペシャルビジュアル解禁が案内されていて、ディズニーの新しい物語の空気がのぞけます。"
+        }
+      ],
+      "url": "https://www.disney.co.jp/news?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/news?utm_source=openai",
+        "title": "ディズニー公式で新しいヒロイン企画の掲載",
+        "site": "www.disney.co.jp",
+        "description": "ディズニー公式ニュース一覧に『ビリーと魔法のはじまり』関連の最新情報が掲載されています。",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ツイステ公式のキャラクターソングCDと配信",
+      "points": [
+        "『Disney Twisted-Wonderland Character Song Collection』のCD＆デジタル配信が決定しています。",
+        "初回生産限定盤や収録曲、特典の案内があります。",
+        "ツイステの公式一次発表として確認できる内容です。"
+      ],
+      "lines": [
+        {
+          "say": "ツイステ公式では、『Disney Twisted-Wonderland Character Song Collection』のCDとデジタル配信が決定しています。",
+          "show": "『Disney Twisted-Wonderland Character Song Collection』"
+        },
+        {
+          "say": "初回生産限定盤や収録曲、特典の案内もあり、作品の音楽をたのしみに待てるお知らせです。",
+          "show": "初回生産限定盤や収録曲、特典の案内もあり、作品の音楽をたのしみに待てるお知らせです。"
+        }
+      ],
+      "url": "https://twisted-wonderland.aniplex.co.jp/news/?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://twisted-wonderland.aniplex.co.jp/news/?utm_source=openai",
+        "title": "ツイステ公式のキャラクターソングCDと配信",
+        "site": "twisted-wonderland.aniplex.co.jp",
+        "description": "『Disney Twisted-Wonderland Character Song Collection』のCD＆デジタル配信が決定しています。",
+        "image": "https://twisted-wonderland.aniplex.co.jp/violet/ogimages/ogimage_0808.png",
+        "icon": null
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "きょうのリルエル・モーニングラジオは、確認できたディズニーの公式情報を中心にお届けしました。",
+      "show": "きょうのリルエル・モーニングラジオは、確認できたディズニーの公式情報を中心にお届けしました。"
+    },
+    {
+      "say": "それでは、どうぞ穏やかな一日を。",
+      "show": "それでは、どうぞ穏やかな一日を。"
+    }
+  ],
+  "date": "2026-12-03",
+  "seconds": 76.56,
+  "lines_timed": [
+    {
+      "start": 0.4,
+      "end": 7.366,
+      "show": "おはようございます。リルエル・モーニングラジオ、きょうもやさしく最新のディズニーニュースをお届けします。",
+      "part": 0
+    },
+    {
+      "start": 7.586,
+      "end": 13.716,
+      "show": "東京ディズニーリゾートとツイステの、確認できた情報だけを静かにご案内します。",
+      "part": 0
+    },
+    {
+      "start": 14.406,
+      "end": 24.762,
+      "show": "『ベスト・オブ・東京ディズニーリゾート・ミュージック ～リメンバー2026～』",
+      "part": 1
+    },
+    {
+      "start": 24.982,
+      "end": 33.434,
+      "show": "発売日は12月9日（水）とされています。パークの一年を音楽で振り返る、うれしい一枚になりそうです。",
+      "part": 1
+    },
+    {
+      "start": 34.124,
+      "end": 40.812,
+      "show": "『ビリーと魔法のはじまり』",
+      "part": 2
+    },
+    {
+      "start": 41.032,
+      "end": 48.787,
+      "show": "種村有菜さんの描き下ろしスペシャルビジュアル解禁が案内されていて、ディズニーの新しい物語の空気がのぞけます。",
+      "part": 2
+    },
+    {
+      "start": 49.477,
+      "end": 57.232,
+      "show": "『Disney Twisted-Wonderland Character Song Collection』",
+      "part": 3
+    },
+    {
+      "start": 57.452,
+      "end": 64.697,
+      "show": "初回生産限定盤や収録曲、特典の案内もあり、作品の音楽をたのしみに待てるお知らせです。",
+      "part": 3
+    },
+    {
+      "start": 65.387,
+      "end": 72.307,
+      "show": "きょうのリルエル・モーニングラジオは、確認できたディズニーの公式情報を中心にお届けしました。",
+      "part": 4
+    },
+    {
+      "start": 72.527,
+      "end": 75.87,
+      "show": "それでは、どうぞ穏やかな一日を。",
+      "part": 4
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.4,
+      "end": 14.406
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 14.406,
+      "end": 34.124
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 34.124,
+      "end": 49.477
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 49.477,
+      "end": 65.387
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 65.387,
+      "end": 76.56
+    }
+  ],
+  "format": "monoradio/news-1",
+  "lang": "ja",
+  "made_at": "2026-12-03T02:38:55+09:00"
+}

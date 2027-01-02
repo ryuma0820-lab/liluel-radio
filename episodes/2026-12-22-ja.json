@@ -1,0 +1,270 @@
+{
+  "title": "リルエル・モーニングラジオ",
+  "opening": [
+    {
+      "say": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。"
+    },
+    {
+      "say": "きょうは、東京ディズニーリゾートとツイステの、確認できたニュースを上品にご紹介します。",
+      "show": "きょうは、東京ディズニーリゾートとツイステの、確認できたニュースを上品にご紹介します。"
+    }
+  ],
+  "news": [
+    {
+      "label": "外部委託先サービス「eventos」不正アクセスによる個人情報漏えいの可能性に関する続報",
+      "points": [
+        "2026年12月21日の公式お知らせ",
+        "外部サービス「eventos」で不正アクセスが発生",
+        "東京ディズニーリゾート側システムへの不正アクセスの形跡や二次被害は確認されていない"
+      ],
+      "lines": [
+        {
+          "say": "東京ディズニーリゾートから、外部委託先サービス「eventos」に関する続報です。個人情報を含むお客様情報が外部に漏えいした可能性について案内がありました。",
+          "show": "東京ディズニーリゾート / 外部委託先サービス「eventos」不正アクセスによる個人情報漏えいの可能性に関する続報"
+        },
+        {
+          "say": "なお、東京ディズニーリゾート側システムへの不正アクセスの形跡や、二次被害は確認されていないとしています。",
+          "show": "二次被害は確認されていないと案内"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/update/?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/tdr/update/?utm_source=openai",
+        "title": "外部委託先サービス「eventos」不正アクセスによる個人情報漏えいの可能性に関する続報",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "2026年12月21日の公式お知らせ",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "東京ディズニーリゾート 公式「サイト更新情報」 2026年12月17日更新",
+      "points": [
+        "ディズニー・パルパルーザ“ミニーのファンダーランド”関連グッズの案内",
+        "2027年1月12日以降、複数店舗でスタンバイパスが必要",
+        "来園計画に関わる運営情報"
+      ],
+      "lines": [
+        {
+          "say": "つづいて、東京ディズニーランドのグッズ案内です。ディズニー・パルパルーザ“ミニーのファンダーランド”関連で、スタンバイパスの案内が出ています。",
+          "show": "東京ディズニーリゾート / サイト更新情報"
+        },
+        {
+          "say": "2027年1月12日以降、複数店舗でスタンバイパスが必要になるとされています。ご予定のある方は、事前確認が安心です。",
+          "show": "2027年1月12日以降 / スタンバイパスが必要"
+        }
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/news/update/?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.tokyodisneyresort.jp/tdr/news/update/?utm_source=openai",
+        "title": "東京ディズニーリゾート 公式「サイト更新情報」 2026年12月17日更新",
+        "site": "www.tokyodisneyresort.jp",
+        "description": "ディズニー・パルパルーザ“ミニーのファンダーランド”関連グッズの案内",
+        "image": null,
+        "icon": null
+      }
+    },
+    {
+      "label": "ディズニーのホリデーマジック：日本でのボランティア施策と支援活動",
+      "points": [
+        "2026年12月16日のディズニー公式ニュース",
+        "Make the Holidays Magicの一環",
+        "日本での社会貢献活動を紹介"
+      ],
+      "lines": [
+        {
+          "say": "ディズニー公式からは、ホリデーの社会貢献活動も届いています。日本では、ボランティアやパートナー企業と協力した支援活動が紹介されました。",
+          "show": "Disney / Make the Holidays Magic"
+        },
+        {
+          "say": "病気と闘うこどもたちと家族に向けた取り組みとして伝えられています。やさしい気持ちが広がる話題ですね。",
+          "show": "病気と闘うこどもたちと家族に向けた支援活動"
+        }
+      ],
+      "url": "https://www.disney.co.jp/corporate/news/2026/20261216?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/corporate/news/2026/20261216?utm_source=openai",
+        "title": "ディズニーのホリデーマジック：日本でのボランティア施策と支援活動",
+        "site": "www.disney.co.jp",
+        "description": "2026年12月16日のディズニー公式ニュース",
+        "image": "https://lumiere-a.akamaihd.net/v1/images/thumbnail_corporate_news_20261216_c3446735.jpeg?region=126%2C0%2C679%2C676",
+        "icon": null
+      }
+    },
+    {
+      "label": "映画『ビリーと魔法のはじまり』 入場者プレゼント第2弾「ねこねこステッカー」",
+      "points": [
+        "公式映画ページでの案内",
+        "12月19日から配布開始の告知",
+        "年末の映画館施策として案内"
+      ],
+      "lines": [
+        {
+          "say": "映画の話題もひとつ。『ビリーと魔法のはじまり』では、入場者プレゼント第2弾として、ねこねこステッカーの配布が告知されています。",
+          "show": "映画『ビリーと魔法のはじまり』"
+        },
+        {
+          "say": "配布は12月19日からと案内されています。お出かけの楽しみが、またひとつ増えますね。",
+          "show": "12月19日から配布開始"
+        }
+      ],
+      "url": "https://www.disney.co.jp/movie/billie/news/20261214_01?utm_source=openai",
+      "details": [
+        null,
+        null,
+        null
+      ],
+      "link": {
+        "url": "https://www.disney.co.jp/movie/billie/news/20261214_01?utm_source=openai",
+        "title": "映画『ビリーと魔法のはじまり』 入場者プレゼント第2弾「ねこねこステッカー」",
+        "site": "www.disney.co.jp",
+        "description": "公式映画ページでの案内",
+        "image": "https://lumiere-a.akamaihd.net/v1/images/billie_news_20261214_tn_01_1x1_1c95a7f6.jpeg?region=0%2C0%2C675%2C675",
+        "icon": null
+      }
+    }
+  ],
+  "closing": [
+    {
+      "say": "きょうのニュースは以上です。お耳を寄せてくださって、ありがとうございます。",
+      "show": "きょうのニュースは以上です。"
+    },
+    {
+      "say": "すてきな一日を、どうぞ穏やかにお過ごしくださいませ。",
+      "show": "すてきな一日を、どうぞ穏やかにお過ごしくださいませ。"
+    }
+  ],
+  "date": "2026-12-22",
+  "seconds": 106.03,
+  "lines_timed": [
+    {
+      "start": 0.4,
+      "end": 5.462,
+      "show": "おはようございます。リルエル・モーニングラジオ、やさしくお届けいたします。",
+      "part": 0
+    },
+    {
+      "start": 5.682,
+      "end": 12.509,
+      "show": "きょうは、東京ディズニーリゾートとツイステの、確認できたニュースを上品にご紹介します。",
+      "part": 0
+    },
+    {
+      "start": 13.199,
+      "end": 26.016,
+      "show": "東京ディズニーリゾート / 外部委託先サービス「eventos」不正アクセスによる個人情報漏えいの可能性に関する続報",
+      "part": 1
+    },
+    {
+      "start": 26.236,
+      "end": 33.759,
+      "show": "二次被害は確認されていないと案内",
+      "part": 1
+    },
+    {
+      "start": 34.449,
+      "end": 44.713,
+      "show": "東京ディズニーリゾート / サイト更新情報",
+      "part": 2
+    },
+    {
+      "start": 44.933,
+      "end": 56.125,
+      "show": "2027年1月12日以降 / スタンバイパスが必要",
+      "part": 2
+    },
+    {
+      "start": 56.815,
+      "end": 67.821,
+      "show": "Disney / Make the Holidays Magic",
+      "part": 3
+    },
+    {
+      "start": 68.041,
+      "end": 76.446,
+      "show": "病気と闘うこどもたちと家族に向けた支援活動",
+      "part": 3
+    },
+    {
+      "start": 77.136,
+      "end": 87.028,
+      "show": "映画『ビリーと魔法のはじまり』",
+      "part": 4
+    },
+    {
+      "start": 87.248,
+      "end": 94.725,
+      "show": "12月19日から配布開始",
+      "part": 4
+    },
+    {
+      "start": 95.415,
+      "end": 101.127,
+      "show": "きょうのニュースは以上です。",
+      "part": 5
+    },
+    {
+      "start": 101.347,
+      "end": 105.341,
+      "show": "すてきな一日を、どうぞ穏やかにお過ごしくださいませ。",
+      "part": 5
+    }
+  ],
+  "segments": [
+    {
+      "kind": "opening",
+      "index": null,
+      "start": 0.4,
+      "end": 13.199
+    },
+    {
+      "kind": "news",
+      "index": 0,
+      "start": 13.199,
+      "end": 34.449
+    },
+    {
+      "kind": "news",
+      "index": 1,
+      "start": 34.449,
+      "end": 56.815
+    },
+    {
+      "kind": "news",
+      "index": 2,
+      "start": 56.815,
+      "end": 77.136
+    },
+    {
+      "kind": "news",
+      "index": 3,
+      "start": 77.136,
+      "end": 95.415
+    },
+    {
+      "kind": "closing",
+      "index": null,
+      "start": 95.415,
+      "end": 106.031
+    }
+  ],
+  "format": "monoradio/news-1",
+  "lang": "ja",
+  "made_at": "2026-12-22T12:24:07+09:00"
+}
